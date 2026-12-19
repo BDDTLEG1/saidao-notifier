@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="617" height="876" alt="image" src="https://github.com/user-attachments/assets/4973831b-a7c9-418c-8280-85293aa4e8d8" />
 
 ### 安装方法
 1. 下载下方附件 `saidao-notifier-v2.0.0.zip` 并解压
