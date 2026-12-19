@@ -1,3 +1,4 @@
+![Uploading image.png…]()
 
 ### 安装方法
 1. 下载下方附件 `saidao-notifier-v2.0.0.zip` 并解压
