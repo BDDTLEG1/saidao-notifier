@@ -1,0 +1,29 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs, temporary & backup files
+*.log
+*.tmp
+*.bak
+*.orig
+webwxgetmsgimg*
+
+# Chrome extension packaging & private keys
+*.pem
+*.crx
+*.zip
+
+# Local credentials / storage exports (never commit)
+.env
+.env.*
+*secret*
+*token*
+*cookie*
+*storage-backup*.json
+*local-config*.json

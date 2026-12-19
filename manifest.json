@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "赛道网开播提醒",
+  "version": "2.0.0",
+  "description": "监控 api.saidao.cc 主播开播状态，支持自动捕获登录态、勾选特定主播、图标角标与带头像开播通知",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage",
+    "webRequest",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://api.saidao.cc/*",
+    "https://saidao.cc/*"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "赛道网开播提醒",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
